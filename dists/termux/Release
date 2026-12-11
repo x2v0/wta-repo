@@ -1,0 +1,27 @@
+Codename: termux
+Version: 1
+Architectures: aarch64
+Description: termux repository
+Suite: termux
+Date: Fri, 11 Dec 2026 14:05:49 UTC
+Components: extras
+MD5Sum:
+ 49e5079b497137ea4bf1f08f7198121f 625 extras/binary-aarch64/Packages
+ 2954b48e54c2b92f4adbc38e0e030d2a 540 extras/binary-aarch64/Packages.xz
+ dc6eea08bb8e9089c3195dee80ff0d94 170 extras/Contents-aarch64
+ 7e38787802e4eec9e47da2e602b35d9e 144 extras/Contents-aarch64.xz
+SHA1:
+ 9477061a0571442a2f195b7ed62a8a4f412aae27 625 extras/binary-aarch64/Packages
+ fc6f907d3a43f54e283f801632ebf344bc1109c1 540 extras/binary-aarch64/Packages.xz
+ 295d3581d1e5ac7e12ddd5c815c8480152ad308e 170 extras/Contents-aarch64
+ 76d33f7b320578e525c3c628d33530182e205310 144 extras/Contents-aarch64.xz
+SHA256:
+ 518d09479318d4a2c1ddbdde2043f711d796d283fae99238c1f2bf5a1ae35b98 625 extras/binary-aarch64/Packages
+ 42b903c10683e69123bfddf6bb9caf43ce1c01561b2d6497db05ad445a4eb525 540 extras/binary-aarch64/Packages.xz
+ d5d65b867f32d68cf9a08993e5fdcde0940111080248be6ba75520d9bb074ab2 170 extras/Contents-aarch64
+ ac6736d368f62e4aeb5cbb74f52445a72a67fa09df22af4bdcc14da3333c7e7e 144 extras/Contents-aarch64.xz
+SHA512:
+ 873845e69c309223c8f2259b2b43e47ca9275edb6b1bb393de18b9fd4f015c2c3181d3493551ed6b0686c530ff9dcc0b0a74142a25e9d17c395e0e9bb31f1b1d 625 extras/binary-aarch64/Packages
+ 84e2aace42fe8779e55c0a2c12562452d6ef02326edd27b51028e103449dee526076a978c261d4c922bae03d48ddd150c4ec051b2d0358d53e18a1c3e8f51826 540 extras/binary-aarch64/Packages.xz
+ 131dc8fcd15d5cab882482700553b564d185eaacb8f0dd00b17f236b78841e0eed3dfeddee1d20153e65148b626d8a99dda0d5f831b13e24204828973831d3ca 170 extras/Contents-aarch64
+ 9da9ab3476d30fd5241facd26b102ab65df01e2fa57760cd2fc06d94ea3ae0e15f1a35c37e1dd5c6107f264ddf4f6a88351ce58f9662bf121fed5a0d09463bd7 144 extras/Contents-aarch64.xz
