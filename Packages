@@ -1,9 +1,9 @@
 Package: wta
-Version: 0.2.0
+Version: 0.2.1
 Architecture: aarch64
-Filename: ./wta_0.2.0_aarch64.deb
-Size: 2829500
-SHA256: f182c634b5a60da4880c5a614ed712e25b49ccf2687f29ebd49f67fea8d91ad9
+Filename: ./wta_0.2.1_aarch64.deb
+Size: 2829788
+SHA256: dff05611cfeb4477147d256563543195ced2cf33f37aea594abe0fe6907257d6
 Maintainer: x2v0
 Homepage: https://github.com/x2v0/w2a
 Description: Swiss knife for APK (build/sign/inspect/diff/serve).
