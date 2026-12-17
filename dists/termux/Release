@@ -6,14 +6,10 @@ Suite: termux
 Date: Thu, 17 Dec 2026 18:00:00 UTC
 Components: extras
 MD5Sum:
- 945cbe6b37f0546c680fe29bd5cc08b1 292 extras/binary-aarch64/Packages
- 2954b48e54c2b92f4adbc38e0e030d2a 540 extras/binary-aarch64/Packages.xz
+ 112365177a3162798ab675f116e6691c 292 extras/binary-aarch64/Packages
 SHA1:
- f17fd1c88c97fdaddfcb65c99a025fd275e5884c 292 extras/binary-aarch64/Packages
- fc6f907d3a43f54e283f801632ebf344bc1109c1 540 extras/binary-aarch64/Packages.xz
+ 979489af36f5db2c1a88c5797382d2103338ee70 292 extras/binary-aarch64/Packages
 SHA256:
- f39edf2ae672817bbf6071d0bcd6d6f59f5f7a0b49cef4dbad3adc16c5bf0b36 292 extras/binary-aarch64/Packages
- 42b903c10683e69123bfddf6bb9caf43ce1c01561b2d6497db05ad445a4eb525 540 extras/binary-aarch64/Packages.xz
+ 722153bf9605df0d29e44405dbfba7b45c6a85f06df2c58ce5dbbdaf25dbd9a5 292 extras/binary-aarch64/Packages
 SHA512:
- a21096e245d747d48b90407b860c15587425bf219eb583735c06945cc5da27478e2e3ebc281cb4681667a9c23340f9c0a6d75d9d1b657cd77c9b7abadfe2aebe 292 extras/binary-aarch64/Packages
- 84e2aace42fe8779e55c0a2c12562452d6ef02326edd27b51028e103449dee526076a978c261d4c922bae03d48ddd150c4ec051b2d0358d53e18a1c3e8f51826 540 extras/binary-aarch64/Packages.xz
+ e77ec8b4f9369b3d0e78e80c1487c3d19d73a5545a18637010ba838369b0a60153ebcb56bf61af10349e4930d6a1e7a96bcfad75130f1dcc0aeef42b5a308548 292 extras/binary-aarch64/Packages
