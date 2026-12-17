@@ -6,10 +6,10 @@ Suite: termux
 Date: Thu, 17 Dec 2026 18:00:00 UTC
 Components: extras
 MD5Sum:
- 112365177a3162798ab675f116e6691c 292 extras/binary-aarch64/Packages
+ 6d4c4020dbabe5c08f94b9907bb5955b 292 extras/binary-aarch64/Packages
 SHA1:
- 979489af36f5db2c1a88c5797382d2103338ee70 292 extras/binary-aarch64/Packages
+ 8e82631fab7cf2d32dee020ce79c070d4b3dea7e 292 extras/binary-aarch64/Packages
 SHA256:
- 722153bf9605df0d29e44405dbfba7b45c6a85f06df2c58ce5dbbdaf25dbd9a5 292 extras/binary-aarch64/Packages
+ 041cf949a9ce6fa8c9734353804ab0005d9a5499404df91f2bbd20658c55c0d1 292 extras/binary-aarch64/Packages
 SHA512:
- e77ec8b4f9369b3d0e78e80c1487c3d19d73a5545a18637010ba838369b0a60153ebcb56bf61af10349e4930d6a1e7a96bcfad75130f1dcc0aeef42b5a308548 292 extras/binary-aarch64/Packages
+ af53bf381ecdb667b93504c5f2902a3c93bcc1596eceb027f0dce885bd4c421d1085eb8bc1bc1ff47b3044960ce8f1b74a943cf4d368f97dfc3573a117d519d4 292 extras/binary-aarch64/Packages
