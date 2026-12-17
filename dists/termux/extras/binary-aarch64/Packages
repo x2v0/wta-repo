@@ -1,15 +1,9 @@
 Package: wta
-Version: 0.2.0
+Version: 0.2.1
 Architecture: aarch64
+Filename: ./wta_0.2.1_aarch64.deb
+Size: 2829300
+SHA256: 01872e7f4cc2ab9e27c9cb0d4c5695eeda253c0dca2aa0b06a7baf08deb81412
 Maintainer: x2v0
-Installed-Size: 9743
-installation_prefix: /data/data/com.termux/files/usr
 Homepage: https://github.com/x2v0/w2a
 Description: Swiss knife for APK (build/sign/inspect/diff/serve).
-Filename: dists/termux/extras/binary-aarch64/wta_0.2.0_aarch64.deb
-Size: 2812752
-MD5Sum: 802f822d0c94ae81dadc68702331a5bc
-SHA1: a2376d105d982f1299dac57d1dcaf4cfa4d306df
-SHA256: 0eef1edd7e5486a614a61bc97c0d16fc66ab634503b7d23bd62f6663ddea6a05
-SHA512: 2f7cb4acdec775cfa11c2f7fac86cc9c451e5d929b5726082582b48a5f6014e7be0164c0892de5b6dfb92896408a4310367ea08811798759223747417efe82fc
-
