@@ -3,21 +3,17 @@ Version: 1
 Architectures: aarch64
 Description: termux repository
 Suite: termux
-Date: 2026-12-17 18:00:00 UTC
+Date: Thu, 17 Dec 2026 18:00:00 UTC
 Components: extras
 MD5Sum:
- a12b142249677a2f9a53ab2334b70e24 292 extras/binary-aarch64/Packages
+ 2e52ead346b780388bacebcd3f3099aa 292 extras/binary-aarch64/Packages
  2954b48e54c2b92f4adbc38e0e030d2a 540 extras/binary-aarch64/Packages.xz
- 7e38787802e4eec9e47da2e602b35d9e 144 extras/Contents-aarch64.xz
 SHA1:
- bd87359e7b580722616659995d7b3083569d803e 292 extras/binary-aarch64/Packages
+ 9e85b1414ab538ddf272a5d6da630f4fe324ad3b 292 extras/binary-aarch64/Packages
  fc6f907d3a43f54e283f801632ebf344bc1109c1 540 extras/binary-aarch64/Packages.xz
- 76d33f7b320578e525c3c628d33530182e205310 144 extras/Contents-aarch64.xz
 SHA256:
- e3dc33409742bdbc949e2d755ca6e41a17e07b9904f33ced9bd2bbea338315d4 292 extras/binary-aarch64/Packages
+ 2d31bb860d1cdaea9055aba7ddaa233a6b97295c16041e412976ceb417a74e9b 292 extras/binary-aarch64/Packages
  42b903c10683e69123bfddf6bb9caf43ce1c01561b2d6497db05ad445a4eb525 540 extras/binary-aarch64/Packages.xz
- ac6736d368f62e4aeb5cbb74f52445a72a67fa09df22af4bdcc14da3333c7e7e 144 extras/Contents-aarch64.xz
 SHA512:
- 342813520daaace93c52aacf6432615118befc0641d843d273dd1084c043f3f5e77edfafe435d473cf6f0c4f45081f96994fe5e1bc22a2899e22fe8197aea7c1 292 extras/binary-aarch64/Packages
+ c672010ada15de1881d967830a42ce2dbf9d49d9a2949c23838fccc63afc8e2671d184a98d3f18122cd7921a7e7898a30fa6d2f35572ee025495f91a59882388 292 extras/binary-aarch64/Packages
  84e2aace42fe8779e55c0a2c12562452d6ef02326edd27b51028e103449dee526076a978c261d4c922bae03d48ddd150c4ec051b2d0358d53e18a1c3e8f51826 540 extras/binary-aarch64/Packages.xz
- 9da9ab3476d30fd5241facd26b102ab65df01e2fa57760cd2fc06d94ea3ae0e15f1a35c37e1dd5c6107f264ddf4f6a88351ce58f9662bf121fed5a0d09463bd7 144 extras/Contents-aarch64.xz
